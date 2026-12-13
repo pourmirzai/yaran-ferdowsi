@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8">
+<title>Bidi regression</title>
+<body>
+<p id="rtl" dir="rtl">React یک کتابخانه است.</p>
+<p id="auto" dir="auto">React یک کتابخانه است.</p>
+<p>شماره <bdi id="fa" dir="ltr">۰۹۱۲ ••• ۴۵۶۷</bdi> است.</p>
+<p>شماره <bdi id="en" dir="ltr">0912 ••• 4567</bdi> است.</p>
+<output id="result">PENDING</output>
+<script>
+const checks = [];
+for (const id of ["fa", "en"]) {
+  const node = document.getElementById(id).firstChild;
+  const first = new Range();
+  const last = new Range();
+  first.setStart(node, 0); first.setEnd(node, 1);
+  last.setStart(node, node.length - 1); last.setEnd(node, node.length);
+  checks.push(first.getBoundingClientRect().left < last.getBoundingClientRect().left);
+}
+checks.push(getComputedStyle(document.getElementById("rtl")).direction === "rtl");
+checks.push(getComputedStyle(document.getElementById("auto")).direction === "ltr");
+document.getElementById("result").textContent = checks.every(Boolean) ? "PASS" : "FAIL";
+</script>
+</body>
+</html>

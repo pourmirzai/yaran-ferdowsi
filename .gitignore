@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+yaran-ferdowsi.zip
+yaran-ferdowsi.skill
+.DS_Store
+sandbox/
+.env
+.env.*
+!.env.example
+.firecrawl/

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "yaran-ferdowsi",
+  "owner": {
+    "name": "morteza",
+    "url": "https://github.com/pourmirzai"
+  },
+  "description": "یاران فردوسی | Persian writing and translation workshop.",
+  "plugins": [
+    {
+      "name": "yaran-ferdowsi",
+      "version": "1.4.1",
+      "source": "./",
+      "license": "LicenseRef-Yaran-Ferdowsi-No-Sale",
+      "keywords": ["persian", "farsi", "rtl", "translation", "zwnj"]
+    }
+  ]
+}

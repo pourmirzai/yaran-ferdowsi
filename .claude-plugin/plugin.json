@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "yaran-ferdowsi",
+  "displayName": "یاران فردوسی",
+  "description": "یاران فردوسی | A Persian workshop for writing, translation, editing and RTL interfaces.",
+  "commands": {
+    "obeyd": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: فقط عبید زاکانی را صدا کن. $ARGUMENTS"},
+    "kasravi": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: فقط احمد کسروی را صدا کن. $ARGUMENTS"},
+    "miremad": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: yf design | فقط میرعماد حسنی را صدا کن. $ARGUMENTS"},
+    "jamalzadeh": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: فقط محمدعلی جمالزاده را صدا کن. $ARGUMENTS"},
+    "dehkhoda": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: فقط علی‌اکبر دهخدا را صدا کن. $ARGUMENTS"},
+    "najafi": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: فقط ابوالحسن نجفی را صدا کن. $ARGUMENTS"},
+    "nima": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: فقط نیما یوشیج را صدا کن. $ARGUMENTS"},
+    "saadi": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: فقط سعدی را صدا کن. $ARGUMENTS"},
+    "shafiei": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: فقط محمدرضا شفیعی کدکنی را صدا کن. $ARGUMENTS"},
+    "neyrizi": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: فقط میرزا احمد نیریزی را صدا کن. $ARGUMENTS"},
+    "yaran": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: $ARGUMENTS"},
+    "ferdowsi": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: $ARGUMENTS"},
+    "yf": {"content": "Use the Skill tool to invoke yaran-ferdowsi:yaran-ferdowsi with this request: $ARGUMENTS"}
+  },
+  "version": "1.4.1",
+  "author": {
+    "name": "morteza",
+    "url": "https://github.com/pourmirzai"
+  },
+  "homepage": "https://github.com/pourmirzai/yaran-ferdowsi",
+  "repository": "https://github.com/pourmirzai/yaran-ferdowsi",
+  "license": "LicenseRef-Yaran-Ferdowsi-No-Sale",
+  "keywords": ["persian", "farsi", "rtl", "translation", "zwnj", "ui-copy", "rtl-ui"]
+}
